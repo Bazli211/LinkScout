@@ -1,0 +1,6 @@
+# created by virtualenv automatically
+scout_env/
+*.png
+__pycache__/
+.env
+scout_report.html
